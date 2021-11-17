@@ -12,6 +12,7 @@
 * **Projektstrukturplan**
     * Working Packages/Projektphasen
         * Definition und Beschreibung der Working Packages
+            * WP1  
         * Zugeordnete Personen aus dem Projektteam
         * Zuordnung der Tasks und Milestones
     * Visuelle Darstellung des Projektstrukturplans (z.B. als Baum)
